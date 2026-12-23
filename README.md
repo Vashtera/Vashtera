@@ -7,7 +7,7 @@ Python
 
 FastAPI 
 
-Redis (learning)
+Redis 
 
 PostgreSQL
 
